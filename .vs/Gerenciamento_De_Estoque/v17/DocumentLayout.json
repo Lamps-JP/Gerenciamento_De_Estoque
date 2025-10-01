@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4351277-C034-413B-A794-F033C77C5F77}|Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque.csproj|c:\\users\\joaop\\onedrive\\\u00E1rea de trabalho\\projetos basicos\\gerenciamento_de_estoque\\gerenciamento_de_estoque\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4351277-C034-413B-A794-F033C77C5F77}|Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque.csproj|solutionrelative:gerenciamento_de_estoque\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4351277-C034-413B-A794-F033C77C5F77}|Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque.csproj|C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\gerenciamento_de_estoque\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4351277-C034-413B-A794-F033C77C5F77}|Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque.csproj|solutionrelative:gerenciamento_de_estoque\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4351277-C034-413B-A794-F033C77C5F77}|Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque.csproj|C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\gerenciamento_de_estoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4351277-C034-413B-A794-F033C77C5F77}|Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque.csproj|solutionrelative:gerenciamento_de_estoque\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque\\Program.cs",
+              "RelativeDocumentMoniker": "Gerenciamento_De_Estoque\\Program.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque\\Program.cs",
+              "RelativeToolTip": "Gerenciamento_De_Estoque\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:45:18.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque\\Form1.cs",
+              "RelativeDocumentMoniker": "Gerenciamento_De_Estoque\\Form1.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque\\Form1.cs",
+              "RelativeToolTip": "Gerenciamento_De_Estoque\\Form1.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAqwHMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:07:18.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque\\Form1.cs",
+              "RelativeDocumentMoniker": "Gerenciamento_De_Estoque\\Form1.cs",
+              "ToolTip": "C:\\Users\\joaop\\OneDrive\\\u00C1rea de Trabalho\\Projetos basicos\\Gerenciamento_De_Estoque\\Gerenciamento_De_Estoque\\Form1.cs [Design]",
+              "RelativeToolTip": "Gerenciamento_De_Estoque\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T23:21:44.61Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
